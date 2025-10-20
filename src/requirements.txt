@@ -8,7 +8,7 @@ anyio==4.10.0
     #   mcp
     #   sse-starlette
     #   starlette
-attrs==25.3.0
+attrs==25.4.0
     # via
     #   jsonschema
     #   referencing
