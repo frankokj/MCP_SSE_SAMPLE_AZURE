@@ -42,7 +42,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 markdown-it-py==4.0.0
     # via rich
-mcp==1.13.0
+mcp==1.19.0
     # via -r requirements.in
 mdurl==0.1.2
     # via markdown-it-py
